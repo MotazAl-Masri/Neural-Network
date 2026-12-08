@@ -30,6 +30,6 @@ layer1.forward(X)
 print(layer1.output)
 print("==================================================================================")
 activation1.forward(layer1.output)
-print(activation1.output)
+print((activation1.output == 0).mean())
  
 
