@@ -1,5 +1,4 @@
 #calculating loss in neural network
-import numpy as np
 import math as mt
 
 softmax_output = [0.7, 0.1, 0.2]
